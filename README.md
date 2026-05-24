@@ -8,4 +8,4 @@ Github Fundamentals such as creating repos, editing files.
 Building making good documentaton habits.
 Organizing my projects for portfolio.
 WHAT'S INSIDE?
-ReadMe updates, course related files, also practice projects for builing up my portfolio.
+ReadMe updates, course related files, also practice projects for building up my portfolio.
